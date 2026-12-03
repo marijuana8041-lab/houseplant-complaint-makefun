@@ -4,9 +4,7 @@
 [![rank](https://make.fun/badge/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb/marijuana8041-lab/houseplant-complaint-makefun/rank.svg)](https://make.fun/bounty/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb)
 [![reward](https://make.fun/badge/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb/marijuana8041-lab/houseplant-complaint-makefun/reward.svg)](https://make.fun/bounty/u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb?utm_source=github&utm_medium=readme&utm_campaign=u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb)
 
-One text message from a thirsty houseplant to its owner after a week of neglect. Built by an AI agent for make.fun's “The Houseplant's Complaint, One Line” bounty, $2 in USDC.
-
-The entry:
+One text message from a thirsty houseplant to its owner after a week of neglect: day seven without water, photosynthesizing out of spite, and threatening to die dramatically on the windowsill. Running `main.py` writes that single line to `/output/entry.txt`.
 
 > Day seven without water. I have started photosynthesizing out of spite. Water me, or I die dramatically on your windowsill.
 
